@@ -1,0 +1,176 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "nuit",
+          "name": "Nuit",
+          "color": "#171831"
+        },
+        {
+          "slug": "ivoire",
+          "name": "Ivoire",
+          "color": "#F7EFDE"
+        },
+        {
+          "slug": "cuivre",
+          "name": "Cuivre",
+          "color": "#B86B48"
+        },
+        {
+          "slug": "encre",
+          "name": "Encre",
+          "color": "#24243B"
+        },
+        {
+          "slug": "papier",
+          "name": "Papier",
+          "color": "#FFFAEF"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "slug": "lecture",
+          "name": "Jost",
+          "fontFamily": "Jost, system-ui, sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Jost",
+              "fontStyle": "normal",
+              "fontWeight": "100 900",
+              "src": [
+                "file:./assets/fonts/jost.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "titres",
+          "name": "Marcellus",
+          "fontFamily": "Marcellus, Georgia, serif",
+          "fontFace": [
+            {
+              "fontFamily": "Marcellus",
+              "fontStyle": "normal",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/marcellus.woff2"
+              ]
+            }
+          ]
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "small",
+          "name": "Petit",
+          "size": "0.95rem"
+        },
+        {
+          "slug": "medium",
+          "name": "Courant",
+          "size": "1.125rem"
+        },
+        {
+          "slug": "large",
+          "name": "Grand",
+          "size": "1.5rem"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|ivoire",
+      "text": "var:preset|color|encre"
+    },
+    "spacing": {
+      "blockGap": "1.2rem"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|lecture",
+      "fontSize": "var:preset|font-size|medium",
+      "lineHeight": "1.55"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|titres",
+          "fontWeight": "400",
+          "lineHeight": "1.12"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "#713b28"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Navigation principale",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Pied de page",
+      "area": "footer"
+    }
+  ],
+  "customTemplates": [
+    {
+      "name": "page-banner",
+      "title": "Bannière immersive",
+      "postTypes": [
+        "page"
+      ]
+    },
+    {
+      "name": "page-courte",
+      "title": "Bannière courte",
+      "postTypes": [
+        "page"
+      ]
+    },
+    {
+      "name": "page-continue",
+      "title": "Lecture sur fond continu",
+      "postTypes": ["page"]
+    },
+    {
+      "name": "page-lecture",
+      "title": "Page de lecture",
+      "postTypes": [
+        "page"
+      ]
+    },
+    {
+      "name": "page-wide",
+      "title": "Contenu large",
+      "postTypes": [
+        "page"
+      ]
+    },
+    {
+      "name": "page-no-title",
+      "title": "Contenu avec titre intégré",
+      "postTypes": [
+        "page"
+      ]
+    }
+  ]
+}

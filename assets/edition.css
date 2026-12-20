@@ -1,0 +1,146 @@
+/* Canevas Gutenberg uniquement. Les contrôles restent accessibles au-dessus des blocs. */
+.editor-styles-wrapper.lbdr-edition {
+  background:#fff;
+  color:#202033;
+  padding-block-end:2rem;
+}
+.lbdr-edition :is(.is-root-container,.lbdr-page,.lbdr-home) { box-sizing:border-box; }
+.lbdr-edition .is-root-container > :is(.lbdr-home,.lbdr-page) {
+  width:100%;
+  max-width:none;
+  padding-inline:0;
+}
+.lbdr-edition :is(.lbdr-page,.lbdr-home,.is-root-container) > :is(.lbdr-section,.lbdr-section-cta,.lbdr-band,.lbdr-final) {
+  max-width:none;
+  padding:clamp(1.5rem,4vw,4rem) max(var(--lbdr-marge),calc((100% - 72rem)/2));
+  box-shadow:none;
+  clip-path:none;
+}
+.lbdr-edition .is-root-container :is(.lbdr-section,.lbdr-final,.lbdr-band,.lbdr-section-cta) :is(h2,h3) {
+  color:var(--texte-section,inherit);
+}
+.lbdr-edition .is-root-container :is(.lbdr-facette,.lbdr-univers-tuile,.lbdr-venue-card,.lbdr-steps-grid > .wp-block-column) { --texte-section:#202033; }
+.lbdr-edition[data-lbdr-format="banniere"] :is(.edit-post-visual-editor__post-title-wrapper,.editor-visual-editor__post-title-wrapper) {
+  box-sizing:border-box;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  max-width:none;
+  min-height:360px;
+  padding:2rem var(--lbdr-marge);
+  margin:0 0 1.5rem;
+  background:linear-gradient(180deg,#202033d9,#20203342 40%,#202033eb),var(--lbdr-image-banniere) center/cover #202033;
+  color:#fff;
+}
+.lbdr-edition[data-lbdr-format="banniere"] [data-lbdr-surtitre]:not([data-lbdr-surtitre=""])::before {
+  content:attr(data-lbdr-surtitre);
+  color:#ffc99d;
+  font-size:.9rem;
+  font-weight:650;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+.lbdr-edition[data-lbdr-format="banniere"] .editor-post-title__input {
+  max-width:100%;
+  margin:0;
+  color:#fff;
+  font-size:clamp(2rem,4.6vw,3.75rem);
+}
+.lbdr-edition .lbdr-home .wp-block-cover.lbdr-hero {
+  min-height:clamp(28rem,65vh,49rem)!important;
+  margin:0;
+  background:#202033 var(--lbdr-image-accueil) center/cover;
+  color:white;
+}
+.lbdr-edition .lbdr-home .lbdr-hero .wp-block-cover__image-background,
+.lbdr-edition[data-lbdr-format="joutes"] .lbdr-cover-hero .wp-block-cover__image-background { opacity:0; }
+.lbdr-edition .lbdr-home .lbdr-hero .wp-block-cover__background {
+  background:linear-gradient(0deg,#101020,transparent 53%),linear-gradient(90deg,#101020c9,transparent 78%)!important;
+  opacity:1!important;
+}
+.lbdr-edition .lbdr-home .lbdr-hero :is(h1,.lbdr-hero-lead) { color:#fff; }
+.lbdr-edition .lbdr-home .lbdr-hero h1 { font-size:clamp(2.05rem,3.4vw,3.7rem); max-width:24ch; }
+.lbdr-edition[data-lbdr-format="joutes"] .wp-block-cover.lbdr-cover-hero {
+  min-height:28rem!important;
+  color:white;
+  background:#171831 var(--lbdr-image-joutes) right 8% center/min(32%,22rem) auto no-repeat;
+}
+.lbdr-edition[data-lbdr-format="joutes"] .lbdr-cover-hero :is(h1,.lbdr-lede) { color:#fff; }
+.lbdr-edition[data-lbdr-format="joutes"] .lbdr-cover-hero > .wp-block-cover__inner-container { margin-inline:0 auto; width:59%; }
+@media(max-width:650px) {
+  .lbdr-edition[data-lbdr-format="joutes"] .wp-block-cover.lbdr-cover-hero {
+    background-image:linear-gradient(#171831a6,#171831),var(--lbdr-image-joutes-mobile);
+    background-size:cover;
+    background-position:center;
+  }
+  .lbdr-edition[data-lbdr-format="joutes"] .lbdr-cover-hero > .wp-block-cover__inner-container { width:100%; }
+}
+
+/* Le canevas cumule les classes de thème et de contenu sur le même élément. */
+.lbdr-edition :is(.lbdr-page,.lbdr-home,.is-root-container) > :is(.lbdr-section,.lbdr-section-cta,.lbdr-band,.lbdr-final,.wp-block-columns) {
+  background:var(--fond-section,#fff)!important;
+  color:var(--texte-section,#202033);
+  --lbdr-text:var(--texte-section,#202033);
+  --lbdr-band-bg:var(--fond-section,#fff);
+  margin-block-start:0;
+}
+.lbdr-edition :is(.lbdr-page,.lbdr-home,.is-root-container) > :is(.lbdr-section,.lbdr-section-cta,.lbdr-band,.lbdr-final,.wp-block-columns)::before { content:none!important; }
+.lbdr-edition[data-lbdr-format="banniere"].post-type-post .is-root-container > :where(:not(.alignwide,.alignfull)) { max-width:var(--lbdr-txt); }
+/* Présentation des images dans les cartes de la boucle de requête. */
+.editor-styles-wrapper .lbdr-news-card > :is(.wp-block-post-featured-image, .wp-block-image) {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  max-width: none;
+}
+.editor-styles-wrapper .lbdr-news-card > :is(.wp-block-post-featured-image, .wp-block-image) img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.editor-styles-wrapper .lbdr-news-card > :is(h3, .wp-block-post-title) {
+  color: var(--lbdr-ivoire);
+}
+.editor-styles-wrapper .wp-block-query:has(.lbdr-news-grid.wp-block-post-template > li) .wp-block-query-no-results {
+  display: none;
+}
+
+.lbdr-edition .lbdr-page .wp-block-button.lbdr-btn-primary > .wp-block-button__link {
+  border: 1px solid var(--color-primary);
+  background-color: var(--color-primary);
+  color: var(--color-primary-content);
+}
+.lbdr-edition .lbdr-page .wp-block-button.lbdr-btn-outline > .wp-block-button__link {
+  border: 1px solid #202033;
+  background-color: #fff;
+  color: #202033;
+}
+
+.editor-styles-wrapper .lbdr-prochaines > .wp-block-heading {
+  color: var(--lbdr-encre);
+}
+.editor-styles-wrapper .lbdr-prochaines .wp-block-button.lbdr-btn-outline .wp-block-button__link {
+  background: #fff;
+  color: var(--lbdr-encre);
+  border: 1px solid currentColor;
+}
+
+/* Même largeur de lecture et même fond que le modèle de page continue. */
+.editor-styles-wrapper.lbdr-edition.lbdr-content--continue {
+  background: var(--fond-lecture);
+  color: var(--texte-lecture);
+}
+.lbdr-edition.lbdr-content--continue :is(.is-root-container,.editor-visual-editor__post-title-wrapper,.edit-post-visual-editor__post-title-wrapper) {
+  max-width: var(--lbdr-contenu,1320px);
+  margin-inline: auto;
+}
+.lbdr-edition.lbdr-content--continue .is-root-container > :is(.lbdr-boutique,.lbdr-fiche,.lbdr-page) {
+  width: 100%;
+  max-width: none;
+}
+.lbdr-edition.lbdr-content--continue .lbdr-produit .wp-block-image img {
+  width: 100%;
+  height: 290px !important;
+  object-fit: contain;
+}
+.lbdr-edition .lbdr-boutique .lbdr-produit h2 a::after { content: none; }

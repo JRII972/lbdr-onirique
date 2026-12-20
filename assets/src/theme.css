@@ -1,0 +1,56 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme) prefix(lbdr);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(lbdr) source(none);
+@import "./fondations.css";
+@import "./navigation.css";
+@import "./contenus.css";
+@import "./navigation-superposee.css";
+@import "./accueil.css";
+@import "./sections-et-carrousel.css";
+@import "./articles-et-pages.css";
+@import "./lecture-continue.css";
+
+@source "../../templates";
+@source "../../parts";
+@source "../../patterns";
+@source "../../functions.php";
+
+@plugin "daisyui" {
+  themes: false;
+  prefix: "ui-";
+  root: ".lbdr-onirique";
+  include: button, card, badge, input, textarea, select, table, carousel;
+  logs: false;
+}
+
+@plugin "daisyui/theme" {
+  name: "onirique";
+  default: true;
+  color-scheme: light;
+  --color-base-100: #fffaf0;
+  --color-base-200: #f7efde;
+  --color-base-300: #e4d6c3;
+  --color-base-content: #24243b;
+  --color-primary: #713b28;
+  --color-primary-content: #fffaf0;
+  --color-secondary: #171831;
+  --color-secondary-content: #f7efde;
+  --color-accent: #b86b48;
+  --color-accent-content: #171831;
+  --color-neutral: #24243b;
+  --color-neutral-content: #f7efde;
+  --color-info: #284d70;
+  --color-info-content: #fffaf0;
+  --color-success: #345b46;
+  --color-success-content: #fffaf0;
+  --color-warning: #e8bf78;
+  --color-warning-content: #171831;
+  --color-error: #8b3543;
+  --color-error-content: #fffaf0;
+  --radius-selector: 0;
+  --radius-field: 0;
+  --radius-box: 0;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}

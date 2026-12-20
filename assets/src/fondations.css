@@ -1,0 +1,22 @@
+.lbdr-onirique, .editor-styles-wrapper {
+  --lbdr-nuit: #171831;
+  --lbdr-papier: #fffaf0;
+  --lbdr-ivoire: #f7efde;
+  --lbdr-encre: #24243b;
+  --lbdr-cuivre: #b86b48;
+  --lbdr-ligne: #e4d6c3;
+  --lbdr-txt: 48rem;
+  --lbdr-large: 75rem;
+  --lbdr-marge: clamp(1rem, 4vw, 3rem);
+}
+
+.lbdr-onirique .wp-site-blocks { padding: 0; }
+.lbdr-onirique .wp-site-blocks > * { margin-block-start: 0; }
+.lbdr-onirique :focus-visible { outline: 3px solid #be704d; outline-offset: 4px; }
+.lbdr-onirique img { max-width: 100%; }
+.lbdr-onirique .wp-block-button__link, .lbdr-content .btn { @apply lbdr:ui-btn; min-height: 2.85rem; height: auto; white-space: normal; line-height: 1.2; text-wrap: balance; }
+.lbdr-onirique .wp-block-button:not(.is-style-outline) > .wp-block-button__link,
+.lbdr-content .btn-primary, .lbdr-content .lbdr-btn-primary .wp-block-button__link { @apply lbdr:ui-btn-primary; }
+.lbdr-onirique .wp-block-button.is-style-outline > .wp-block-button__link,
+.lbdr-content .btn-outline, .lbdr-content .lbdr-btn-outline .wp-block-button__link { @apply lbdr:ui-btn-outline; color: inherit; }
+.lbdr-content .btn-sm { @apply lbdr:ui-btn-sm; }
