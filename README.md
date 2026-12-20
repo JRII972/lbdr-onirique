@@ -13,7 +13,7 @@ npm ci
 npm run package
 ```
 
-Le ZIP versionné se trouve dans `dist/`. Après avoir poussé le commit, créer une release GitHub avec le tag correspondant (par exemple `v1.1.1`) et joindre `dist/lbdr-onirique-1.1.1.zip`.
+Le ZIP versionné se trouve dans `dist/`. Après avoir poussé le commit, pousser un tag correspondant (par exemple `v1.1.1`) : GitHub Actions construit, teste et publie la release avec son ZIP. Une release créée manuellement sur GitHub reçoit également le ZIP via ce workflow. Le lancement manuel du workflow teste uniquement la construction.
 
 ## Dépôt privé (facultatif)
 
